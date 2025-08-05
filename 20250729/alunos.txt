@@ -1,0 +1,3 @@
+joao = 7
+maria = 8
+marcos = 9

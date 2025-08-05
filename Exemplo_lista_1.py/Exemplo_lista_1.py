@@ -1,0 +1,23 @@
+lista = [4, 5, 3, 5]
+print(f"Lista inicial: {lista}")
+lista.append(2)
+print(f"Acrecenta um item na {lista}")
+lista.insert(2,-3)
+print(f"Acrecenta -3 na posição 2 {lista}")
+lista.remove(4)
+print(f"Remove o 4 da lista: {lista}")
+lista.sort()
+print(f"Ordena a lista em forma crecente {lista}")
+lista.reverse()
+print(f"Ordena a lista em forma decrescente {lista}")
+qnt = lista.count(5)
+print(f"Count conta quantas vezes aparece na lista: {qnt}")
+exc = lista.pop()
+print(f"pop remova último item da lista: {lista}")
+print(f"item removido da lista: {exc}")
+del lista[2]
+print(f"Del exclui o item da lista, de acordo com a posição: {lista}")
+del lista[2:5]
+print(f"Apága uma faixa especifica {lista}")
+lista.clear()
+print(f"Limpa a lista {lista}")
